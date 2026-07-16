@@ -21,7 +21,7 @@
 
 ## Структура проекта
 ```
-Volozhenkova-JS-Labs-4-Sem
+Esipov-JS-Labs-4-Sem
 ├─ README.md
 ├─ index.html
 ├─ second.html
